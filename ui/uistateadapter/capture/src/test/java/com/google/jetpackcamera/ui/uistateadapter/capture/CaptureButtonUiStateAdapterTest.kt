@@ -97,7 +97,7 @@ class CaptureButtonUiStateAdapterTest {
     @Test
     fun from_cameraRunning_recordingStarting_returnsIdleAndEnabled() {
         val cameraState = defaultCameraState.copy(
-             videoRecordingState = VideoRecordingState.Starting(null)
+            videoRecordingState = VideoRecordingState.Starting(null)
         )
         val uiState = CaptureButtonUiState.from(
             defaultCameraAppSettings,
